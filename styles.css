@@ -1,5 +1,5 @@
 :root {
-  --bg: #111612;
+  --bg: #f3eddf;
   --panel: #f8f2e6;
   --panel-dark: #17251c;
   --ink: #142018;
@@ -24,12 +24,12 @@ body {
   min-height: 100vh;
   font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   color: var(--ink);
-  background: var(--brand-red);
+  background: var(--bg);
 }
 
 .intro,
 .credit {
-  color: var(--cream);
+  color: var(--ink);
 }
 
 button {
@@ -42,7 +42,7 @@ button {
   grid-template-columns: 1fr;
   gap: 10px;
   padding: 10px;
-  background: var(--brand-red);
+  background: #f3eddf;
 }
 
 .reading-panel,
@@ -110,10 +110,12 @@ h1 {
 
 .lede {
   max-width: 620px;
-  margin: 0;
-  color: var(--gold);
-  font-size: 0.94rem;
-  line-height: 1.48;
+  margin: 8px 0 0;
+  color: var(--ink);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(2.2rem, 9vw, 4.5rem);
+  font-weight: 600;
+  line-height: 1;
 }
 
 .primary-action,
@@ -168,6 +170,7 @@ h1 {
   display: block;
   width: min(72%, 230px);
   height: auto;
+  filter: brightness(0);
 }
 
 .card-content {
@@ -267,6 +270,7 @@ h2 {
   width: 38px;
   height: 38px;
   object-fit: contain;
+  filter: brightness(0);
 }
 
 .deck-chip span {
@@ -278,7 +282,7 @@ h2 {
 
 .credit {
   margin: 0;
-  color: rgba(255, 250, 240, 0.72);
+  color: rgba(20, 32, 24, 0.72);
   font-size: 0.78rem;
   line-height: 1.55;
 }
@@ -289,7 +293,7 @@ h2 {
 }
 
 .credit blockquote {
-  color: rgba(255, 250, 240, 0.88);
+  color: rgba(20, 32, 24, 0.88);
   font-family: "Cormorant Garamond", Georgia, serif;
   font-size: 1.12rem;
   line-height: 1.28;
